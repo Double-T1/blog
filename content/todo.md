@@ -13,3 +13,6 @@ title = 'TODO'
   - pgo
   - compiler
   - runtime
+4. gpu
+    - why are gpu so much faster for model inference
+    - time sharing vs mps

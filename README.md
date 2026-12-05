@@ -8,7 +8,6 @@ https://double-t1.github.io/blog/
 flowchart LR
     subgraph Authoring["Authoring"]
         A["Any device / editor"]
-        N["Notion<br/>(optional)"]
     end
 
     subgraph Source["Source of Truth"]
@@ -27,7 +26,6 @@ flowchart LR
     end
 
     A --> M
-    N -. "sync / export" .-> M
     M --> G
 
     G --> GA

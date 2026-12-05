@@ -1,7 +1,7 @@
 ---
 title: CPU usage on kubernetes
 date: 2026-12-05
-draft: true
+draft: false
 tags:
   - Kubernetes
   - go

@@ -30,3 +30,6 @@ Kubernetes netwokring involves a few components, including the DNS server, CNI, 
 0. Optional, often deployed as daemonset
 1. app resolver asks nodelpcal dnscache for dns resolution
 2. Returns the response if it has the result, if not, dnscache relays the lookup to the DNS Server
+
+
+# Cross cluster communication

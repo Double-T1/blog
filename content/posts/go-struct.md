@@ -1,8 +1,12 @@
-+++
-date = '2026-11-26T12:47:31+08:00'
-title = 'Memory usage of go struct based on the sequnce of fields'
-tags = ['go','performance']
-+++
+---
+title: Memory usage of go struct based on the sequnce of fields
+date: 2026-11-26
+draft: false
+tags:
+  - go
+  - performance
+---
+
 
 # Overview
 This is a PR review i got during work, where the sequnce of field placement affects the totla memory usage
